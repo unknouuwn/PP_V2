@@ -1,0 +1,20 @@
+[
+  {
+    "firstName": "Тимур",
+    "lastName": "Кузнецов",
+    "middleName": "Анатольевич",
+    "birthDate": "2006-06-02",
+    "startYear": 2022,
+    "faculty": "Информатика",
+    "id": "1775547709978"
+  },
+  {
+    "firstName": "Иван",
+    "lastName": "Иванов",
+    "middleName": "Иванович",
+    "birthDate": "1999-04-02",
+    "startYear": 2005,
+    "faculty": "Математика",
+    "id": "1775547746188"
+  }
+]
